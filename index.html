@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Honoré &amp; Hadja Mariama — Notre mariage</title>
+<title>Mikaël &amp; Mariam — Notre mariage</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -95,7 +95,10 @@
   .couple{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:20px}
   .couple figure{margin:0;display:flex;flex-direction:column;gap:10px}
   .couple{max-width:520px;margin-left:auto;margin-right:auto}
-  .couple img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:center 25%;border-radius:999px 999px 18px 18px;border:1px solid var(--gold);padding:5px;background:#fff;box-sizing:border-box}
+  .couple.names{margin-top:10px}
+  .couple.names p{margin:0}
+  .verse{margin:22px auto 0;max-width:440px;font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:19px;line-height:1.45;color:var(--muted)}
+  .couple img{display:block;width:100%;height:auto;aspect-ratio:2/3;object-fit:cover;object-position:center 20%;border-radius:999px 999px 18px 18px;border:1px solid var(--gold);padding:5px;background:#fff;box-sizing:border-box}
   .couple .nm{display:block;font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(19px,4.6vw,26px);font-weight:600;line-height:1.15}
   .couple .jb{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-text);margin-top:4px}
 
@@ -156,8 +159,8 @@
 -->
 <script>
 const CONFIG = {
-  marie: "Honoré",
-  mariee: "Hadja Mariama",
+  marie: "Mikaël",
+  mariee: "Mariam",
   // Date et heure de début, format AAAA-MM-JJTHH:MM (heure de Conakry, UTC+0)
   date: "",                       // ex. "2026-12-19T10:00"
   ville: "Guéckédou",
@@ -165,25 +168,25 @@ const CONFIG = {
   // Numéro WhatsApp qui reçoit les confirmations, format international sans + ni espaces
   whatsapp: "224623013579",
   histoire: [
-    "Lui lit la terre en géologue de mine ; elle donne la parole aux gens par la communication. Tous deux chez Rio Tinto, ils ont trouvé l'un en l'autre le plus précieux des gisements.",
-    "À l'époque, ils étaient deux collaborateurs réunis par une même mission professionnelle. Des échanges, des discussions, des réunions et beaucoup d'implication ont rythmé cette aventure.",
-    "Et le plus intéressant, c'est qu'ils ont accompli ce projet avec brio ! Mission réussie, objectifs atteints, projet bouclé avec succès.",
+    "Lui regarde la terre avec l'œil d'un géologue ; elle, communicante, donne vie aux histoires et crée du lien à travers les mots.",
+    "Au départ, ils étaient juste deux collaborateurs, un jour réunis par une même mission professionnelle. Des échanges houleux, des réflexions dans un calme abyssal… Mission réussie, objectifs atteints, projet bouclé avec succès.",
     "Mais visiblement, cette première réussite leur avait donné le goût des grands projets ! Après avoir démontré leur capacité à travailler ensemble dans le monde professionnel, ils ont décidé de passer à un projet encore plus ambitieux : le mariage.",
-    "Cette fois, pas de groupe WhatsApp pour coordonner les activités, pas de réunion de clôture, pas de rapport final. Juste deux personnes qui ont décidé d'avancer ensemble pour la vie. Et si le premier projet avait une date de fin, celui-ci, ils espèrent bien qu'il n'en aura jamais !",
-    "La morale de cette histoire : ils sont entrés dans un groupe WhatsApp pour réaliser un projet spécial chez Rio Tinto. Ils en sont ressortis avec une réussite professionnelle et, surtout, avec un partenaire pour la vie.",
-    "Chez Rio Tinto, ils ont accompli leur projet spécial. Aujourd'hui, ils lancent leur projet le plus précieux : construire ensemble leur propre foyer !"
+    "Cette fois, pas de groupe WhatsApp pour coordonner les activités. Juste deux personnes qui ont décidé d'avancer ensemble pour la vie. Et si le premier projet avait une date de fin, celui-ci, ils espèrent bien qu'il n'en aura jamais !",
+    "La morale de cette histoire : il y a des personnes qui croisent notre chemin à un moment donné de notre histoire, mais qui y restent pour toujours.",
+    "Aujourd'hui, ils lancent leur projet le plus précieux : construire ensemble leur propre foyer !"
   ],
   // Chaque événement : date au format AAAA-MM-JJTHH:MM, duree en heures (pour « Ajouter au calendrier »)
   programme: [
-    { date: "2026-12-10T09:00", duree: 2, heure: "", titre: "Cérémonie religieuse",     lieu: "Guéckédou", lien: "https://maps.apple/p/VpP0beK9iFIL0w", note: "" },
-    { date: "2026-12-10T16:00", duree: 3, heure: "", titre: "Cérémonie traditionnelle", lieu: "Guéckédou", lien: "https://maps.apple/p/VpP0beK9iFIL0w", note: "" },
-    { date: "2026-12-11T16:00", duree: 1, heure: "", titre: "Mariage civil",            lieu: "Guéckédou", lien: "https://maps.apple/p/VpP0beK9iFIL0w", note: "" },
-    { date: "2026-12-11T17:00", duree: 5, heure: "", titre: "Réception",                lieu: "Guéckédou", lien: "https://maps.apple/p/VpP0beK9iFIL0w", note: "" }
+    { date: "2026-12-10T09:00", duree: 2, heure: "", titre: "Mariage religieux",          lieu: "Chez les parents de la mariée, Guéckédou", lien: "", note: "" },
+    { date: "2026-12-10T16:00", duree: 3, heure: "", titre: "Mariage traditionnel (Koré)", lieu: "Chez les parents de la mariée, Hermankono, près du dépôt", lien: "", note: "" },
+    { date: "2026-12-11T10:00", duree: 1, heure: "", titre: "Mariage civil",               lieu: "Mairie de Guéckédou", lien: "", note: "" },
+    { date: "2026-12-11T16:00", duree: 5, heure: "", titre: "Réception",                   lieu: "Oasis, Bambo", lien: "", note: "" }
   ],
   // Personnes d'honneur (témoins, parrains, marraines…)
   honneur: [
-    { role: "Témoin", nom: "Gaoussou Cissé" },
-    { role: "Parrain", nom: "Ibrahima Kalil Fassassy" }
+    { role: "Parrain",  nom: "Ibrahima Kalil Fassassy", metier: "Ingénieur" },
+    { role: "Marraine", nom: "Kadiatou Korka Diallo",   metier: "Communicante" },
+    { role: "Témoin",   nom: "Gaoussou Cissé",          metier: "" }
   ],
   // Lien Google Maps du lieu principal (bouton « Itinéraire »)
   carte: "https://maps.apple/p/VpP0beK9iFIL0w",
@@ -245,13 +248,17 @@ const CONFIG = {
       <p class="eyebrow">Les mariés</p>
       <div class="couple">
         <figure>
-          <img src="photos/honore.jpg" alt="Honoré Mikael Sarah, en costume bleu marine" loading="lazy" width="900" height="900">
-          <figcaption><span class="nm">Honoré Mikael Sarah</span><span class="jb">Géologue de mine</span></figcaption>
+          <img src="photos/couple-1.jpg" alt="Mikaël et Mariam, en tenues noires brodées, posant ensemble" loading="lazy" width="948" height="1400">
         </figure>
         <figure>
-          <img src="photos/hadja-mariama.jpg" alt="Hadja Mariama Diallo, en robe de mariée" loading="lazy" width="900" height="900">
-          <figcaption><span class="nm">Hadja Mariama Diallo</span><span class="jb">Communication</span></figcaption>
+          <img src="photos/couple-2.jpg" alt="Mikaël et Mariam en pied, elle en robe de dentelle noire" loading="lazy" width="1000" height="1400">
         </figure>
+      </div>
+      <div class="couple names">
+        <p><span class="nm">Mikaël</span><span class="jb">Géologue</span></p>
+        <p><span class="nm">Mariam</span><span class="jb">Communicante</span></p>
+      </div>
+      <p class="verse">« Ainsi, ils ne sont plus deux, mais une seule chair. Donc, ce que Dieu a uni, que l'homme ne le sépare pas ! »</p>
       </div>
     </div>
   </section>
@@ -259,7 +266,7 @@ const CONFIG = {
   <section class="story center" id="histoire">
     <div class="wrap">
       <p class="eyebrow">Notre histoire</p>
-      <h2 class="title">Deux strates, une même roche</h2>
+      <h2 class="title">Deux litages, une même roche</h2>
       <div id="story"></div>
     </div>
   </section>
@@ -362,12 +369,12 @@ const CONFIG = {
   $('n1').textContent = C.marie;
   $('n2').textContent = C.mariee;
   document.title = `${C.marie} & ${C.mariee} — Notre mariage`;
-  $('mono').textContent = `${C.marie[0]} & ${C.mariee.split(' ').map(w => w[0]).join(' ')}`;
+  $('mono').textContent = `${C.marie[0]} & ${C.mariee[0]}`;
   $('offert').textContent = C.offertPar ? `Site offert avec amitié par ${C.offertPar}` : '';
 
   // Intro enveloppe
   const initials = C.mariee.split(' ').map(w => w[0]).join('');
-  $('seal-txt').textContent = `${C.marie[0]} · ${initials}`;
+  $('seal-txt').textContent = `${C.marie[0]} · ${C.mariee[0]}`;
   $('env-names').textContent = `${C.marie} & ${C.mariee}`;
   const intro = $('intro');
   document.body.classList.add('locked');
@@ -454,7 +461,7 @@ const CONFIG = {
 
   // Personnes d'honneur
   $('honor').innerHTML = C.honneur.map(h => `
-    <div><p class="role">${esc(h.role)}</p><p class="who">${h.nom ? esc(h.nom) : '<span class="ph" style="font-size:18px">[Nom]</span>'}</p></div>`).join('');
+    <div><p class="role">${esc(h.role)}</p><p class="who">${h.nom ? esc(h.nom) : '<span class="ph" style="font-size:18px">[Nom]</span>'}</p>${h.metier ? `<p style="margin:4px 0 0;font-size:14px;color:var(--muted)">${esc(h.metier)}</p>` : ''}</div>`).join('');
 
   // Lieux
   const pin = '<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>';
