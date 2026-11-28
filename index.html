@@ -142,6 +142,8 @@
   #intro.open .seal{opacity:0;transform:translate(-50%,-50%) scale(.6)}
   #intro.open .env-flap{transform:rotateX(180deg);z-index:0}
   #intro.open .env-card{transform:translateY(-38%)}
+  .env-card p{transition:opacity .4s ease .5s}
+  #intro:not(.open) .env-card p{opacity:0}
   #intro .strata-intro{position:absolute;left:0;right:0;bottom:0;width:100%;height:110px;pointer-events:none}
   @media (prefers-reduced-motion:reduce){
     #intro,.env-card,.env-flap,.seal{transition:none!important}
